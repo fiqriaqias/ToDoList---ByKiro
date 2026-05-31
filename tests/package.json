@@ -1,0 +1,13 @@
+{
+  "name": "todolist-pbt-tests",
+  "version": "1.0.0",
+  "description": "Property-based tests for TodoList app using fast-check",
+  "scripts": {
+    "test:pbt": "node pbt.js",
+    "test:unit": "node unit.js"
+  },
+  "devDependencies": {
+    "fast-check": "^3.13.0",
+    "uvu": "^0.5.6"
+  }
+}

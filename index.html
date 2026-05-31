@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TodoList</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="storage-error-banner" class="storage-error-banner hidden" role="alert" aria-live="assertive">
+    <span id="storage-error-msg"></span>
+    <button id="storage-error-close" aria-label="Tutup pesan kesalahan">✕</button>
+  </div>
+
+  <div id="app">
+    <header>
+      <h1>TodoList</h1>
+    </header>
+
+    <section id="input-section">
+      <div class="input-row">
+        <label for="task-input" class="sr-only">Tambahkan tugas baru</label>
+        <input
+          id="task-input"
+          type="text"
+          maxlength="500"
+          placeholder="Tambahkan tugas baru..."
+          aria-describedby="error-msg"
+          autocomplete="off"
+        />
+        <button id="add-btn">Tambah</button>
+      </div>
+      <p id="error-msg" class="error hidden" role="alert" aria-live="polite"></p>
+    </section>
+
+    <section id="filter-section" aria-label="Filter tugas">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="active">Aktif</button>
+      <button class="filter-btn" data-filter="completed">Selesai</button>
+    </section>
+
+    <ul id="todo-list" aria-label="Daftar tugas" aria-live="polite"></ul>
+
+    <footer id="summary-footer">
+      <span id="summary-count" aria-live="polite">0 tugas tersisa</span>
+      <button id="clear-completed-btn" class="hidden">Hapus Selesai</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
